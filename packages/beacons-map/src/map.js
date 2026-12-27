@@ -204,8 +204,6 @@ class BeaconsMapView extends LitElement {
       zoomControl: true
     }).setView([ 46.49067, 11.33982 ], 13)
 
-    self.map.scrollWheelZoom.disable()
-
     self.map.on('dragstart', () => {
       if (!self._fitting) {
         self._userAdjusted = true
